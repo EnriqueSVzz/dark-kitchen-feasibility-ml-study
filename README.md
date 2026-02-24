@@ -131,6 +131,14 @@ This project demonstrates:
 
 ---
 
+## Key Findings
+
+- High purchase intention is associated with preference for spicy flavors.
+- Weekend consumption is more common among high-intention consumers.
+- Openness to new food positively correlates with willingness to try innovative concepts.
+- Consumers with lower monthly spending show lower purchase intention.
+- Taste preference (salty) is negatively associated with high purchase intention.
+
 ## 📌 Author
 
 Enrique Vázquez  
